@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Report a situation</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div id="report-root" class="hidden">
+        <div class="backdrop"></div>
+
+        <form class="report-panel" id="report-form">
+            <h1>Report a situation</h1>
+
+            <div class="field-block title-block">
+                <label for="report-title">Title</label>
+                <span>Enter the title for your report</span>
+                <input id="report-title" name="title" maxlength="30" autocomplete="off" />
+                <div class="title-status-row">
+                    <span class="title-limit-text" id="title-limit-text">Maximum 30 characters</span>
+                    <span class="title-counter" id="title-counter">0 / 30</span>
+                </div>
+            </div>
+
+            <div class="field-block description-block">
+                <label for="report-description">Description</label>
+                <span>Enter the description for your report</span>
+                <textarea id="report-description" name="description" maxlength="800"></textarea>
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="buttons">
+                <button type="button" class="btn cancel" id="cancel-btn">Cancel</button>
+                <button type="submit" class="btn submit">Submit</button>
+            </div>
+        </form>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
